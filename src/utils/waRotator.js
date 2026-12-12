@@ -1,8 +1,8 @@
 /**
  * WhatsApp Link Rotator Logic
  * Mendistribusikan chat pelanggan ke beberapa nomor admin (Tim 1 - Tim 5)
- * Berurutan dari Tim 1, Tim 2, Tim 3, dan Tim 4 secara bergantian (round-robin).
- * Tim 5 dinonaktifkan.
+ * Berurutan dari Tim 2, Tim 3, Tim 4, dan Tim 5 secara bergantian (round-robin).
+ * Tim 1 dinonaktifkan.
  */
 
 // Helper normalisasi nomor telepon ke format internasional 62...
@@ -31,7 +31,7 @@ export const WA_ADMIN_POOL = [
     rawNumber: '838-6107-0987',
     cleanNumber: normalizePhoneNumber('838-6107-0987'),
     status: 'online',
-    active: true
+    active: false
   },
   {
     id: 2,
@@ -71,7 +71,7 @@ export const WA_ADMIN_POOL = [
     rawNumber: '831-7632-6063',
     cleanNumber: normalizePhoneNumber('831-7632-6063'),
     status: 'online',
-    active: false
+    active: true
   }
 ];
 
