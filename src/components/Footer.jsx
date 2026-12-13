@@ -1,6 +1,6 @@
 import React from 'react';
 import { Instagram } from 'lucide-react';
-import { openRotatedWhatsApp } from '../utils/waRotator';
+import { openRotatedWhatsApp } from './WhatsAppAdmin';
 import './Footer.css';
 
 export default function Footer() {

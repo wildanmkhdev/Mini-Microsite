@@ -20,7 +20,7 @@ import {
   MessageCircle,
   BadgePercent
 } from 'lucide-react';
-import { openRotatedWhatsApp } from '../utils/waRotator';
+import { openRotatedWhatsApp } from './WhatsAppAdmin';
 import './PriceList.css';
 
 export default function PriceList() {
