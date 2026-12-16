@@ -4,8 +4,8 @@ import './WhatsAppAdmin.css';
 
 /* ==========================================================================
    WhatsApp Link Rotator — logika rotasi admin + tombol CTA dalam satu berkas
-   Mendistribusikan chat pelanggan ke beberapa nomor admin (Tim 1 - Tim 5)
-   Berurutan dari Tim 2, Tim 3, Tim 4, dan Tim 5 (round-robin).
+   Mendistribusikan chat pelanggan ke beberapa nomor admin (Tim 1 - Tim 6)
+   Berurutan dari Tim 2, Tim 3, Tim 4, Tim 5, dan Tim 6 (round-robin).
    Tim 1 dinonaktifkan.
    ========================================================================== */
 
@@ -74,6 +74,16 @@ export const WA_ADMIN_POOL = [
     displayNumber: '0831-7632-6063',
     rawNumber: '831-7632-6063',
     cleanNumber: normalizePhoneNumber('831-7632-6063'),
+    status: 'online',
+    active: true
+  },
+  {
+    id: 6,
+    team: 'Tim 6',
+    label: 'Admin Tim 6',
+    displayNumber: '0851-5816-0683',
+    rawNumber: '851-5816-0683',
+    cleanNumber: normalizePhoneNumber('851-5816-0683'),
     status: 'online',
     active: true
   }
@@ -178,7 +188,7 @@ export function openRotatedWhatsApp(message, strategy = 'round-robin') {
 export default function WhatsAppAdmin() {
   const handleClickWA = () => {
     const defaultMsg = 'Halo Admin @jokitugasaja_id, saya ingin order joki tugas. Mohon dibantu estimasi harga dan waktu pengerjaan ya kak!';
-    // Round-robin ke Tim 2, Tim 3, Tim 4, dan Tim 5 (Tim 1 nonaktif)
+    // Round-robin ke Tim 2, Tim 3, Tim 4, Tim 5, dan Tim 6 (Tim 1 nonaktif)
     openRotatedWhatsApp(defaultMsg, 'round-robin');
   };
 
